@@ -1,0 +1,1782 @@
+{
+  "schema_version": "1.0",
+  "legal_basis": "Regulation (EU) 2024/1689",
+  "source": "https://aiactcheck.site/check/",
+  "total_sectors": 55,
+  "sectors": [
+    {
+      "slug": "hr-recruitment-ai",
+      "name": "HR & Recruitment AI",
+      "tier": "High Risk (Annex III)",
+      "articleRef": "Article 6 & Annex III(4)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15M or 3% global revenue",
+      "summary": "AI systems used for candidate recruitment, screening resumes, evaluating interviews, and monitoring employee productivity are classified as High-Risk.",
+      "keyRequirements": [
+        "Continuous algorithmic bias testing against gender and ethnicity discrimination",
+        "Human oversight controls allowing HR recruiters to override model scores",
+        "Complete technical documentation of model training data and performance metrics",
+        "Registration of the system in the public EU AI Database"
+      ],
+      "exemptions": "Simple keyword filters without machine learning ranking are generally exempt.",
+      "recommendedActionPlan": [
+        {
+          "title": "Continuous Algorithmic Bias Auditing",
+          "desc": "Execute regular demographic disparity testing on resume screening algorithms to prevent gender and racial discrimination per Article 10."
+        },
+        {
+          "title": "Implement Human-in-the-Loop Override",
+          "desc": "Equip recruiters with explicit authority and interface controls to reject or override algorithmic scores per Article 14."
+        },
+        {
+          "title": "Compile Article 11 Technical Records",
+          "desc": "Assemble technical documentation and register the tool in the EU AI Database before commercial use."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/hr-recruitment-ai/"
+    },
+    {
+      "slug": "fintech-credit-scoring",
+      "name": "FinTech & Credit Scoring AI",
+      "tier": "High Risk (Annex III)",
+      "articleRef": "Annex III(5)(b)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15M or 3% global revenue",
+      "summary": "AI evaluating creditworthiness or establishing credit scores for individuals is high-risk due to direct economic exclusion impact.",
+      "keyRequirements": [
+        "Rigorous data governance to prevent socio-economic and demographic proxy bias",
+        "Detailed explanation of credit score factors provided to rejected applicants",
+        "Automated logging of credit determination events for auditability",
+        "Comprehensive conformity self-assessment under Annex VI"
+      ],
+      "exemptions": "Internal fraud detection systems that do not alter customer credit terms have lower compliance burden.",
+      "recommendedActionPlan": [
+        {
+          "title": "Data Governance & Proxy Audits",
+          "desc": "Screen credit scoring training sets to eliminate discriminatory socio-economic proxy variables per Article 10."
+        },
+        {
+          "title": "Explainability Interface",
+          "desc": "Provide clear automated explanations of key factors behind adverse credit determinations."
+        },
+        {
+          "title": "Conformity Self-Assessment",
+          "desc": "Complete internal conformity assessment and continuous post-market monitoring under Annex VI."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/fintech-credit-scoring/"
+    },
+    {
+      "slug": "healthcare-medical-diagnostics",
+      "name": "Healthcare & Medical Diagnostics AI",
+      "tier": "High Risk (Annex I / III)",
+      "articleRef": "Annex I (MDR 2017/745) & Annex III",
+      "deadline": "August 2, 2027",
+      "maxFine": "€15M or 3% global revenue",
+      "summary": "AI software used for disease diagnosis, clinical decision support, or medical device monitoring falls under strict European medical safety laws and the AI Act.",
+      "keyRequirements": [
+        "Third-party Notified Body conformity assessment (Annex VII)",
+        "Clinical evaluation and empirical validation data",
+        "Rigorous adversarial testing against data drift and false positives",
+        "Strict cybersecurity protocols complying with MDR and NIS 2"
+      ],
+      "exemptions": "Hospital administrative scheduling tools without clinical impact are minimal risk.",
+      "recommendedActionPlan": [
+        {
+          "title": "Notified Body Certification",
+          "desc": "Coordinate joint conformity assessment under Medical Device Regulation (MDR 2017/745) and AI Act Annex VII before August 2, 2027."
+        },
+        {
+          "title": "Clinical Validation Trials",
+          "desc": "Validate diagnostic accuracy against diverse European patient populations and clinical benchmark datasets."
+        },
+        {
+          "title": "Cybersecurity & NIS 2 Hardening",
+          "desc": "Implement robust adversarial defenses and prompt injection shielding per Article 15."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/healthcare-medical-diagnostics/"
+    },
+    {
+      "slug": "customer-service-chatbots",
+      "name": "Customer Service Chatbots & Virtual Agents",
+      "tier": "Limited Risk",
+      "articleRef": "Article 50(1)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€7.5M or 1.5% global revenue",
+      "summary": "Conversational agents that interact directly with consumers must clearly disclose that the user is interacting with an artificial intelligence system.",
+      "keyRequirements": [
+        "Unambiguous visual disclosure badge or welcome notice declaring AI identity",
+        "Clear mechanisms to escalate customer queries to a human representative",
+        "Compliance with general consumer protection and anti-dark-pattern rules"
+      ],
+      "exemptions": "Rule-based FAQ scripts with zero natural language generation.",
+      "recommendedActionPlan": [
+        {
+          "title": "Disclose AI Identity",
+          "desc": "Implement unambiguous visual and text disclaimers informing users they are interacting with an AI system per Article 50(1)."
+        },
+        {
+          "title": "Human Escalation Path",
+          "desc": "Provide intuitive controls for customers to transfer to human agents or appeal automated responses."
+        },
+        {
+          "title": "Document Transparency Protocols",
+          "desc": "Maintain records of transparency design and prompt disclosures for European AI Office review."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/customer-service-chatbots/"
+    },
+    {
+      "slug": "education-grading-proctoring",
+      "name": "EdTech, Grading & AI Proctoring",
+      "tier": "High Risk (Annex III)",
+      "articleRef": "Annex III(3)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15M or 3% global revenue",
+      "summary": "AI used to assess students, grade exams, detect cheating via webcam proctoring, or decide admission to educational institutions is high-risk.",
+      "keyRequirements": [
+        "Continuous testing to avoid discriminatory grading against neurodivergent students",
+        "Human educator review requirements for disciplinary actions and fail grades",
+        "High data protection standards for juvenile student personal data"
+      ],
+      "exemptions": "General language learning apps without formal grading or accreditation impact.",
+      "recommendedActionPlan": [
+        {
+          "title": "Neurodivergent Bias Testing",
+          "desc": "Audit proctoring and grading models to ensure neurodivergent students are not falsely flagged for cheating."
+        },
+        {
+          "title": "Educator Override Protocol",
+          "desc": "Require certified human educator confirmation for any automated exam disqualification or adverse grade."
+        },
+        {
+          "title": "Student Data Protection Safeguards",
+          "desc": "Enforce strict encryption and minimal data retention for student video and biometric records."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/education-grading-proctoring/"
+    },
+    {
+      "slug": "biometric-surveillance-attendance",
+      "name": "Biometric Identification & Attendance",
+      "tier": "Prohibited / High Risk",
+      "articleRef": "Article 5 & Annex III(1)",
+      "deadline": "February 2, 2025 (In Force)",
+      "maxFine": "€35M or 7% global revenue",
+      "summary": "Real-time biometric surveillance in public spaces is strictly banned. Workplace attendance biometrics carry heavy restrictions and require strict legal justification.",
+      "keyRequirements": [
+        "Immediate cessation of real-time public facial recognition systems",
+        "Third-party conformity assessment for permitted biometric categorization tools",
+        "Prohibition against scraping biometric images from social media or CCTV"
+      ],
+      "exemptions": "1:1 biometric authentication on user's personal device (e.g., FaceID unlock).",
+      "recommendedActionPlan": [
+        {
+          "title": "Cease Public Real-Time Surveillance",
+          "desc": "Immediately dismantle or deactivate real-time public biometric surveillance prohibited under Article 5(1)(d)."
+        },
+        {
+          "title": "Audit Workplace Consent Validity",
+          "desc": "Verify that employee attendance systems rely on local 1:1 on-device matching rather than centralized surveillance."
+        },
+        {
+          "title": "Third-Party Conformity Assessment",
+          "desc": "Undergo Notified Body certification for permitted Annex III biometric categorization systems."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/biometric-surveillance-attendance/"
+    },
+    {
+      "slug": "synthetic-media-deepfakes",
+      "name": "Generative Media & Deepfakes",
+      "tier": "Limited Risk",
+      "articleRef": "Article 50(2) & 50(4)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€7.5M or 1.5% global revenue",
+      "summary": "AI generators of audio, images, or video depicting real persons or events must label content as artificially generated or manipulated.",
+      "keyRequirements": [
+        "Machine-readable metadata watermarks embedded in file headers (C2PA standard)",
+        "Prominent visible or audible disclosure informing viewers of artificial generation",
+        "Strict liability for non-consensual deepfakes"
+      ],
+      "exemptions": "Artistic and satirical works where labeling is adapted to prevent destroying creative intent.",
+      "recommendedActionPlan": [
+        {
+          "title": "Embed Machine-Readable Metadata",
+          "desc": "Integrate cryptographic C2PA or watermarking headers declaring content as artificially generated per Article 50(2)."
+        },
+        {
+          "title": "Visible & Audible Disclaimers",
+          "desc": "Ensure all published deepfakes or synthetic video/audio display prominent user disclosures per Article 50(4)."
+        },
+        {
+          "title": "Consent and Rights Clearance",
+          "desc": "Ensure legal permissions are documented before depicting recognizable individuals."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/synthetic-media-deepfakes/"
+    },
+    {
+      "slug": "insurance-risk-underwriting",
+      "name": "Insurance Risk & Underwriting AI",
+      "tier": "High Risk (Annex III)",
+      "articleRef": "Annex III(5)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15M or 3% global revenue",
+      "summary": "AI systems used for risk assessment and pricing in life and health insurance are designated as High-Risk.",
+      "keyRequirements": [
+        "Actuarial fairness auditing to prevent historical discriminatory redlining",
+        "Comprehensive transparency reports detailing pricing variables",
+        "Ongoing post-market risk monitoring"
+      ],
+      "exemptions": "Property & casualty policy administration systems.",
+      "recommendedActionPlan": [
+        {
+          "title": "Actuarial Fairness Audits",
+          "desc": "Audit health and life insurance pricing models to eliminate unlawful demographic proxies and redlining."
+        },
+        {
+          "title": "Transparency Documentation",
+          "desc": "Document risk factors and weight distributions in clear compliance files for regulatory inspection."
+        },
+        {
+          "title": "Post-Market Monitoring",
+          "desc": "Continuously monitor claim rejection rates across demographic cohorts to detect disparate impact."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/insurance-risk-underwriting/"
+    },
+    {
+      "slug": "critical-infrastructure-energy",
+      "name": "Critical Infrastructure & Smart Grid AI",
+      "tier": "High Risk (Annex III)",
+      "articleRef": "Annex III(2)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15M or 3% global revenue",
+      "summary": "AI acting as safety components in the management and operation of road traffic, water, gas, heating, and electricity supply.",
+      "keyRequirements": [
+        "Resilience testing against adversarial cyber-attacks and environmental disruptions",
+        "Fail-safe mechanical or manual override procedures",
+        "Compliance with EU NIS 2 Directive standards"
+      ],
+      "exemptions": "Non-critical telemetry dashboards without automated control capabilities.",
+      "recommendedActionPlan": [
+        {
+          "title": "Fail-Safe Manual Overrides",
+          "desc": "Build physical and manual kill switches enabling operators to decouple automated grid controllers within milliseconds."
+        },
+        {
+          "title": "Adversarial Cyber-Hardening",
+          "desc": "Conduct stress-testing against nation-state cyberattacks and sensor spoofing in compliance with NIS 2."
+        },
+        {
+          "title": "Lifecycle Logging Architecture",
+          "desc": "Retain high-frequency telemetry logs throughout the operational lifetime of grid infrastructure components."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/critical-infrastructure-energy/"
+    },
+    {
+      "slug": "law-enforcement-predictive-policing",
+      "name": "Law Enforcement & Predictive Policing",
+      "tier": "Prohibited / High Risk",
+      "articleRef": "Article 5(1)(d) & Annex III(6)",
+      "deadline": "February 2, 2025 (In Force)",
+      "maxFine": "€35M or 7% global revenue",
+      "summary": "Individual risk assessment predicting criminal offending based solely on profiling or personality traits is strictly prohibited.",
+      "keyRequirements": [
+        "Complete prohibition against predictive profiling of individuals",
+        "Strict oversight for legitimate forensic investigative tools",
+        "Judicial authorization requirements for investigative AI use"
+      ],
+      "exemptions": "General statistical geographic crime mapping without personal tracking.",
+      "recommendedActionPlan": [
+        {
+          "title": "Cease Prohibited Profiling",
+          "desc": "Immediately halt deployment of individual recidivism risk prediction tools prohibited under Article 5(1)(d)."
+        },
+        {
+          "title": "Verify Judicial Authorization",
+          "desc": "Ensure any non-prohibited forensic investigative analytics operate strictly under judicial warrant and oversight."
+        },
+        {
+          "title": "Fundamental Rights Impact Assessment",
+          "desc": "Conduct a mandatory FRIA prior to testing any predictive analytics in public administration."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/law-enforcement-predictive-policing/"
+    },
+    {
+      "slug": "vibe-coding-micro-saas",
+      "name": "Indie Hackers & Vibe Coding Micro-SaaS",
+      "tier": "Minimal to Limited Risk",
+      "articleRef": "Articles 50 & 99",
+      "deadline": "August 2, 2026",
+      "maxFine": "Proportionate SME Caps",
+      "summary": "Bootstrapped apps, wrapper tools, and vibe-coded micro-SaaS are generally minimal or limited risk, unless deploying in regulated sectors.",
+      "keyRequirements": [
+        "Article 50 transparency disclosure if end users chat with AI",
+        "Verification that upstream API providers fulfill GPAI documentation obligations",
+        "Terms of service updates informing users of algorithmic outputs"
+      ],
+      "exemptions": "Internal productivity utilities with zero external public exposure.",
+      "recommendedActionPlan": [
+        {
+          "title": "Verify Upstream GPAI Pass-Through",
+          "desc": "Confirm your AI API provider maintains valid EU AI Act technical documentation and copyright policies under Article 53."
+        },
+        {
+          "title": "Add Article 50 Transparency Notices",
+          "desc": "Display clear disclosures on user-facing outputs and conversational chat boxes."
+        },
+        {
+          "title": "Ensure GDPR Data Hygiene",
+          "desc": "Implement zero-data retention agreements with model vendors to protect user privacy."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/vibe-coding-micro-saas/"
+    },
+    {
+      "slug": "autonomous-trading-bots",
+      "name": "Algorithmic & Autonomous Trading Bots",
+      "tier": "Limited to High Risk",
+      "articleRef": "MiFID II & EU AI Act",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15M or MiFID II Fines",
+      "summary": "Trading algorithms operating on financial markets must satisfy MiFID II algorithmic trading governance alongside AI Act safety expectations.",
+      "keyRequirements": [
+        "Kill-switch mechanisms to prevent cascading market flash-crashes",
+        "Back-testing against market manipulation and unintended volatility",
+        "Audit trail of all executed trades and decision logic"
+      ],
+      "exemptions": "Passive portfolio rebalancing trackers.",
+      "recommendedActionPlan": [
+        {
+          "title": "Circuit Breakers & Flash-Crash Controls",
+          "desc": "Integrate automated algorithmic kill-switches and rate limiters complying with MiFID II and AI Act safety rules."
+        },
+        {
+          "title": "Market Volatility Back-Testing",
+          "desc": "Back-test algorithms across historic high-volatility liquidity shocks to prevent destabilizing market effects."
+        },
+        {
+          "title": "Comprehensive Order Audit Trail",
+          "desc": "Record immutable timestamped audit logs for every generated order, quote, and algorithmic cancellation."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/autonomous-trading-bots/"
+    },
+    {
+      "slug": "emotion-recognition-sentiment",
+      "name": "Emotion Recognition & Sentiment Analysis",
+      "tier": "Prohibited in Workplaces / Limited Risk",
+      "articleRef": "Article 5(1)(f) & Article 50(3)",
+      "deadline": "February 2, 2025 (Banned in workplace/education) / August 2, 2026 (Transparency for other settings)",
+      "maxFine": "€35M or 7% global revenue",
+      "summary": "Emotion recognition in workplaces and educational institutions is banned outright. In other settings, strict user disclosure is required.",
+      "keyRequirements": [
+        "Total prohibition against employee emotion monitoring or student mood tracking",
+        "Explicit disclosure when analyzing customer sentiment in retail or entertainment",
+        "Consent mechanisms under GDPR Article 9 for biometric data"
+      ],
+      "exemptions": "Medical applications detecting clinical depression or neurological symptoms.",
+      "recommendedActionPlan": [
+        {
+          "title": "Eliminate Workplace & Education Monitoring",
+          "desc": "Immediately dismantle emotion recognition systems in workplace and school environments banned under Article 5(1)(f)."
+        },
+        {
+          "title": "Implement Article 50(3) Transparency",
+          "desc": "In permitted commercial settings, provide clear advance notice to individuals exposed to emotion recognition."
+        },
+        {
+          "title": "Secure Explicit GDPR Consent",
+          "desc": "Obtain freely given Article 9 explicit consent when processing biometric emotion data."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/emotion-recognition-sentiment/"
+    },
+    {
+      "slug": "general-purpose-ai-foundation",
+      "name": "General-Purpose AI & Foundation Models",
+      "tier": "Chapter V Obligations",
+      "articleRef": "Articles 51-55",
+      "deadline": "August 2, 2025 (In Force)",
+      "maxFine": "€15M or 3% global revenue",
+      "summary": "Companies developing foundation models (LLMs, multimodal models) must publish model summaries, respect EU copyright, and mitigate systemic risks.",
+      "keyRequirements": [
+        "Publication of comprehensive training data source summaries",
+        "Establishment of EU copyright compliance policies",
+        "Adversarial red-teaming for models exceeding 10^25 FLOPs",
+        "Incident reporting to the European AI Office"
+      ],
+      "exemptions": "Pure research and development prototypes not placed on commercial market.",
+      "recommendedActionPlan": [
+        {
+          "title": "Publish Training Data Summary",
+          "desc": "Compile and publish a comprehensive summary of data used for training per Article 53(1)(d)."
+        },
+        {
+          "title": "Union Copyright Compliance",
+          "desc": "Establish a verifiable copyright compliance policy honoring text and data mining opt-outs under Article 53(1)(c)."
+        },
+        {
+          "title": "AI Office Interface & Systemic Testing",
+          "desc": "Prepare technical files for the European AI Office and perform adversarial red-teaming if computing power exceeds 10^25 FLOPs."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/general-purpose-ai-foundation/"
+    },
+    {
+      "slug": "content-recommendation-algorithms",
+      "name": "Content Recommendation & Personalization",
+      "tier": "Minimal Risk (DSA Overlap)",
+      "articleRef": "Digital Services Act & AI Act",
+      "deadline": "Ongoing under DSA",
+      "maxFine": "Regulated under DSA (6% global turnover)",
+      "summary": "Standard recommendation feeds (e-commerce suggestions, music playlists, article feeds) are minimal risk under the AI Act.",
+      "keyRequirements": [
+        "Compliance with Digital Services Act transparency for very large platforms (VLOPs)",
+        "Clear option for users to adjust recommendation parameters where applicable",
+        "Absence of subliminal behavioral manipulation"
+      ],
+      "exemptions": "Standard collaborative filtering and matrix factorization models.",
+      "recommendedActionPlan": [
+        {
+          "title": "Assess Digital Services Act Alignment",
+          "desc": "Review recommendation feeds against DSA Article 27 transparency requirements for recommender systems."
+        },
+        {
+          "title": "Provide User Parameter Controls",
+          "desc": "Offer users options to inspect or adjust recommendation criteria and disable personalized profiling."
+        },
+        {
+          "title": "Audit for Dark Patterns",
+          "desc": "Ensure recommendation loops do not exploit user vulnerabilities or employ deceptive interface patterns."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/content-recommendation-algorithms/"
+    },
+    {
+      "slug": "applicant-tracking-systems",
+      "name": "Applicant Tracking & Resume Screening",
+      "category": "HR Tech",
+      "tier": "High Risk",
+      "articleRef": "Article 6 & Annex III(4)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Demographic bias in candidate shortlisting",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(4)(a)",
+      "summary": "AI systems deployed in Applicant Tracking & Resume Screening (HR Tech) are classified as High Risk under Article 6 & Annex III(4)(a). Engineering and legal teams must mitigate demographic bias in candidate shortlisting prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Annual statistical disparity testing across protected demographic cohorts",
+        "Recruiter UI override enabling manual reversal of algorithmic rejection",
+        "Immutable logging of all candidate ranking scores for 12 months"
+      ],
+      "exemptions": "Boolean keyword filters with zero algorithmic ranking or predictive scoring. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate HR Tech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting demographic bias in candidate shortlisting across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Applicant Tracking & Resume Screening outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Article 6 & Annex III(4)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/applicant-tracking-systems/"
+    },
+    {
+      "slug": "automated-underwriting",
+      "name": "Automated Insurance Underwriting",
+      "category": "InsurTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(5)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Discriminatory pricing and healthcare exclusion",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(5)(a)",
+      "summary": "AI systems deployed in Automated Insurance Underwriting (InsurTech) are classified as High Risk under Annex III(5)(a). Engineering and legal teams must mitigate discriminatory pricing and healthcare exclusion prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Actuarial auditing to eliminate demographic proxy variables",
+        "Automated adverse decision factor disclosure provided to applicants",
+        "Human underwriter review protocol for high-value policy rejections"
+      ],
+      "exemptions": "Property and casualty underwriting algorithms with zero personal health data. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate InsurTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting discriminatory pricing and healthcare exclusion across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Automated Insurance Underwriting outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(5)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/automated-underwriting/"
+    },
+    {
+      "slug": "loan-credit-scoring",
+      "name": "Automated Credit Scoring & Loan Evaluation",
+      "category": "FinTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(5)(b)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Socio-economic redlining and credit denial",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(5)(b)",
+      "summary": "AI systems deployed in Automated Credit Scoring & Loan Evaluation (FinTech) are classified as High Risk under Annex III(5)(b). Engineering and legal teams must mitigate socio-economic redlining and credit denial prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Exclusion of protected demographic proxies from credit scoring models",
+        "Itemized adverse-action explanation reports for denied borrowers",
+        "Continuous post-market monitoring for demographic disparity drift"
+      ],
+      "exemptions": "Fraud detection models that do not modify credit limits or terms. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate FinTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting socio-economic redlining and credit denial across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Automated Credit Scoring & Loan Evaluation outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(5)(b)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/loan-credit-scoring/"
+    },
+    {
+      "slug": "radiology-diagnostic-ai",
+      "name": "Radiology & Medical Diagnostic Imaging",
+      "category": "HealthTech",
+      "tier": "High Risk",
+      "articleRef": "Annex I (MDR 2017/745) & Annex III",
+      "deadline": "August 2, 2027",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Diagnostic false negatives and clinical misclassification",
+      "officialSource": "Regulation (EU) 2024/1689 Annex I",
+      "summary": "AI systems deployed in Radiology & Medical Diagnostic Imaging (HealthTech) are classified as High Risk under Annex I (MDR 2017/745) & Annex III. Engineering and legal teams must mitigate diagnostic false negatives and clinical misclassification prior to the August 2, 2027 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Joint Notified Body CE-mark certification under MDR and AI Act Annex VII",
+        "Clinical validation trials on ethnically diverse European hospital cohorts",
+        "Prompt injection and adversarial input shielding per Article 15"
+      ],
+      "exemptions": "Hospital scheduling or PACS storage tools with zero diagnostic analytics. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate HealthTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting diagnostic false negatives and clinical misclassification across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Radiology & Medical Diagnostic Imaging outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex I (MDR 2017/745) & Annex III) prior to August 2, 2027."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/radiology-diagnostic-ai/"
+    },
+    {
+      "slug": "student-grading-proctoring",
+      "name": "Automated Student Grading & Exam Proctoring",
+      "category": "EdTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(3)(b)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "False cheating flags against neurodivergent students",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(3)(b)",
+      "summary": "AI systems deployed in Automated Student Grading & Exam Proctoring (EdTech) are classified as High Risk under Annex III(3)(b). Engineering and legal teams must mitigate false cheating flags against neurodivergent students prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Neurodivergent facial and gaze pattern tolerance thresholds in proctoring",
+        "Mandatory certified educator review for disciplinary actions or fail grades",
+        "Immediate deletion of biometric video feeds following verification"
+      ],
+      "exemptions": "Grammar correction and vocabulary learning apps with zero formal exam grading. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate EdTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting false cheating flags against neurodivergent students across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Automated Student Grading & Exam Proctoring outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(3)(b)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/student-grading-proctoring/"
+    },
+    {
+      "slug": "worker-productivity-monitoring",
+      "name": "Employee Productivity & Keystroke Monitoring",
+      "category": "Enterprise SaaS",
+      "tier": "High Risk",
+      "articleRef": "Annex III(4)(b)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Pervasive workplace surveillance and arbitrary worker evaluation",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(4)(b)",
+      "summary": "AI systems deployed in Employee Productivity & Keystroke Monitoring (Enterprise SaaS) are classified as High Risk under Annex III(4)(b). Engineering and legal teams must mitigate pervasive workplace surveillance and arbitrary worker evaluation prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Prior consultation and formal notification to employee works councils",
+        "Prohibition against fully automated employee dismissal or disciplinary action",
+        "Aggregated team-level reporting to prevent individual micro-surveillance"
+      ],
+      "exemptions": "General company-wide network firewall and security access logs. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate Enterprise SaaS Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting pervasive workplace surveillance and arbitrary worker evaluation across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Employee Productivity & Keystroke Monitoring outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(4)(b)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/worker-productivity-monitoring/"
+    },
+    {
+      "slug": "customer-support-chatbots",
+      "name": "Customer Service Chatbots & Virtual Agents",
+      "category": "Support Tech",
+      "tier": "Limited Risk",
+      "articleRef": "Article 50(1)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€7,500,000 or 1.5% global turnover",
+      "riskVector": "Deceptive human impersonation in consumer dialogue",
+      "officialSource": "Regulation (EU) 2024/1689 Article 50(1)",
+      "summary": "AI systems deployed in Customer Service Chatbots & Virtual Agents (Support Tech) are classified as Limited Risk under Article 50(1). Engineering and legal teams must mitigate deceptive human impersonation in consumer dialogue prior to the August 2, 2026 statutory deadline, with non-compliance capped at €7,500,000 or 1.5% global turnover.",
+      "keyRequirements": [
+        "Unambiguous visual or textual disclosure declaring AI identity on first message",
+        "One-click customer escalation path transferring conversation to a human",
+        "Maintenance of system transparency instructions for downstream deployers"
+      ],
+      "exemptions": "Deterministic decision-tree FAQ bots with zero natural language generation. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy Article 50(1) User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on Customer Service Chatbots & Virtual Agents interfaces prior to August 2, 2026."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating Support Tech APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2024/1689 Article 50(1)."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Deterministic decision-tree FAQ bots with zero natural language generation so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/customer-support-chatbots/"
+    },
+    {
+      "slug": "synthetic-video-deepfakes",
+      "name": "Generative Video & Deepfake Production",
+      "category": "MediaTech",
+      "tier": "Limited Risk",
+      "articleRef": "Article 50(2) & 50(4)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€7,500,000 or 1.5% global turnover",
+      "riskVector": "Disinformation and non-consensual depiction of individuals",
+      "officialSource": "Regulation (EU) 2024/1689 Article 50(4)",
+      "summary": "AI systems deployed in Generative Video & Deepfake Production (MediaTech) are classified as Limited Risk under Article 50(2) & 50(4). Engineering and legal teams must mitigate disinformation and non-consensual depiction of individuals prior to the August 2, 2026 statutory deadline, with non-compliance capped at €7,500,000 or 1.5% global turnover.",
+      "keyRequirements": [
+        "Cryptographic C2PA metadata embedding in all exported media headers",
+        "Prominent visual watermarking notifying viewers of artificial generation",
+        "Documented copyright compliance policies for underlying generative models"
+      ],
+      "exemptions": "Satirical or creative artistic works where subtle disclosure preserves artistic integrity. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy Article 50(2) & 50(4) User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on Generative Video & Deepfake Production interfaces prior to August 2, 2026."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating MediaTech APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2024/1689 Article 50(4)."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Satirical or creative artistic works where subtle disclosure preserves artistic integrity so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/synthetic-video-deepfakes/"
+    },
+    {
+      "slug": "voice-cloning-telephony",
+      "name": "Voice Cloning & Synthetic Telephony Agents",
+      "category": "AudioTech",
+      "tier": "Limited Risk",
+      "articleRef": "Article 50(1) & 50(2)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€7,500,000 or 1.5% global turnover",
+      "riskVector": "Audio spoofing and social engineering fraud",
+      "officialSource": "Regulation (EU) 2024/1689 Article 50(1)",
+      "summary": "AI systems deployed in Voice Cloning & Synthetic Telephony Agents (AudioTech) are classified as Limited Risk under Article 50(1) & 50(2). Engineering and legal teams must mitigate audio spoofing and social engineering fraud prior to the August 2, 2026 statutory deadline, with non-compliance capped at €7,500,000 or 1.5% global turnover.",
+      "keyRequirements": [
+        "Verbal automated disclosure statement played at call inception",
+        "Audio watermarking embedded across voice transmission packets",
+        "Immediate human agent transfer upon consumer request"
+      ],
+      "exemptions": "Basic IVR touch-tone routing systems with pre-recorded human audio. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy Article 50(1) & 50(2) User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on Voice Cloning & Synthetic Telephony Agents interfaces prior to August 2, 2026."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating AudioTech APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2024/1689 Article 50(1)."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Basic IVR touch-tone routing systems with pre-recorded human audio so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/voice-cloning-telephony/"
+    },
+    {
+      "slug": "ai-code-copilots",
+      "name": "AI Code Completion & IDE Copilots",
+      "category": "DevTools",
+      "tier": "Minimal to Limited Risk",
+      "articleRef": "Article 50 & Recital 68",
+      "deadline": "August 2, 2026",
+      "maxFine": "Proportionate SME Caps",
+      "riskVector": "Undisclosed synthetic text in commercial codebases",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 68",
+      "summary": "AI systems deployed in AI Code Completion & IDE Copilots (DevTools) are classified as Minimal to Limited Risk under Article 50 & Recital 68. Engineering and legal teams must mitigate undisclosed synthetic text in commercial codebases prior to the August 2, 2026 statutory deadline, with non-compliance capped at Proportionate SME Caps.",
+      "keyRequirements": [
+        "Disclosure in developer terms of service regarding AI-assisted generation",
+        "Pass-through verification that upstream model honors Union copyright opt-outs",
+        "Exclusion of private enterprise code repositories from upstream telemetry"
+      ],
+      "exemptions": "Internal developer utilities operating purely on local on-premise hardware. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy Article 50 & Recital 68 User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on AI Code Completion & IDE Copilots interfaces prior to August 2, 2026."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating DevTools APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2024/1689 Recital 68."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Internal developer utilities operating purely on local on-premise hardware so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/ai-code-copilots/"
+    },
+    {
+      "slug": "biometric-access-control",
+      "name": "Biometric Door Entry & Attendance Hardware",
+      "category": "Security",
+      "tier": "High Risk vs Minimal",
+      "articleRef": "Article 5(1)(d) & Annex III(1)",
+      "deadline": "February 2, 2025",
+      "maxFine": "€35,000,000 or 7% global turnover",
+      "riskVector": "Centralized biometric database breach and mass surveillance",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(1)",
+      "summary": "AI systems deployed in Biometric Door Entry & Attendance Hardware (Security) are classified as High Risk vs Minimal under Article 5(1)(d) & Annex III(1). Engineering and legal teams must mitigate centralized biometric database breach and mass surveillance prior to the February 2, 2025 statutory deadline, with non-compliance capped at €35,000,000 or 7% global turnover.",
+      "keyRequirements": [
+        "Local 1:1 on-device template matching with cryptographic enclave storage",
+        "No remote biometric identification or public corridor camera linkage",
+        "Mandatory GDPR Article 9 explicit employee consent mechanisms"
+      ],
+      "exemptions": "Personal device unlocking (e.g. FaceID) where biometric data never leaves user device. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate Security Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting centralized biometric database breach and mass surveillance across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Biometric Door Entry & Attendance Hardware outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Article 5(1)(d) & Annex III(1)) prior to February 2, 2025."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/biometric-access-control/"
+    },
+    {
+      "slug": "smart-grid-load-balancing",
+      "name": "Smart Grid & Energy Infrastructure AI",
+      "category": "CleanTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(2)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Cascading power grid blackouts and grid vulnerability",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(2)(a)",
+      "summary": "AI systems deployed in Smart Grid & Energy Infrastructure AI (CleanTech) are classified as High Risk under Annex III(2)(a). Engineering and legal teams must mitigate cascading power grid blackouts and grid vulnerability prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Hard-wired manual emergency decoupling switches operable by engineers",
+        "Continuous stress testing against nation-state adversarial cyber attacks per NIS 2",
+        "High-frequency automated event logging retained across grid operational lifecycle"
+      ],
+      "exemptions": "Passive telemetry dashboards lacking automated substation control capability. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate CleanTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting cascading power grid blackouts and grid vulnerability across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Smart Grid & Energy Infrastructure AI outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(2)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/smart-grid-load-balancing/"
+    },
+    {
+      "slug": "predictive-policing-profiling",
+      "name": "Predictive Crime Profiling & Recidivism",
+      "category": "GovTech",
+      "tier": "Prohibited",
+      "articleRef": "Article 5(1)(d)",
+      "deadline": "February 2, 2025",
+      "maxFine": "€35,000,000 or 7% global turnover",
+      "riskVector": "Constitutional civil liberty violations and profiling",
+      "officialSource": "Regulation (EU) 2024/1689 Article 5(1)(d)",
+      "summary": "AI systems deployed in Predictive Crime Profiling & Recidivism (GovTech) are classified as Prohibited under Article 5(1)(d). Engineering and legal teams must mitigate constitutional civil liberty violations and profiling prior to the February 2, 2025 statutory deadline, with non-compliance capped at €35,000,000 or 7% global turnover.",
+      "keyRequirements": [
+        "Immediate cessation of individual criminal likelihood prediction tools",
+        "Removal of personality trait predictive algorithms from law enforcement systems",
+        "Independent judicial oversight for all forensic investigative software"
+      ],
+      "exemptions": "General geographic heat-mapping of past incidents without personal profiling. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Decommission Prohibited GovTech Workflows",
+          "desc": "Immediately block or remove algorithmic behaviors triggering Article 5(1)(d) bans against constitutional civil liberty violations and profiling across EU-facing deployments (in force since February 2, 2025)."
+        },
+        {
+          "title": "Re-Architect Toward Safe-Harbor Boundaries",
+          "desc": "Refactor product logic to operate strictly within non-prohibited boundaries such as: General geographic heat-mapping of past incidents without personal profiling."
+        },
+        {
+          "title": "Preserve Legal Audit & Cessation Records",
+          "desc": "Document architectural removal and market withdrawal decisions referencing Regulation (EU) 2024/1689 Article 5(1)(d) for national supervisory authorities."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/predictive-policing-profiling/"
+    },
+    {
+      "slug": "workplace-emotion-detection",
+      "name": "Workplace Emotion & Mood Surveillance",
+      "category": "HR Tech",
+      "tier": "Prohibited",
+      "articleRef": "Article 5(1)(f)",
+      "deadline": "February 2, 2025",
+      "maxFine": "€35,000,000 or 7% global turnover",
+      "riskVector": "Psychological coercion and intrusive workplace monitoring",
+      "officialSource": "Regulation (EU) 2024/1689 Article 5(1)(f)",
+      "summary": "AI systems deployed in Workplace Emotion & Mood Surveillance (HR Tech) are classified as Prohibited under Article 5(1)(f). Engineering and legal teams must mitigate psychological coercion and intrusive workplace monitoring prior to the February 2, 2025 statutory deadline, with non-compliance capped at €35,000,000 or 7% global turnover.",
+      "keyRequirements": [
+        "Immediate deactivation of employee facial sentiment or tone monitoring",
+        "Dismantling of student attention-tracking webcams in educational software",
+        "Company-wide compliance certification affirming absence of emotion scanning"
+      ],
+      "exemptions": "Medical or neurological diagnostic software assessing clinical depression. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Decommission Prohibited HR Tech Workflows",
+          "desc": "Immediately block or remove algorithmic behaviors triggering Article 5(1)(f) bans against psychological coercion and intrusive workplace monitoring across EU-facing deployments (in force since February 2, 2025)."
+        },
+        {
+          "title": "Re-Architect Toward Safe-Harbor Boundaries",
+          "desc": "Refactor product logic to operate strictly within non-prohibited boundaries such as: Medical or neurological diagnostic software assessing clinical depression."
+        },
+        {
+          "title": "Preserve Legal Audit & Cessation Records",
+          "desc": "Document architectural removal and market withdrawal decisions referencing Regulation (EU) 2024/1689 Article 5(1)(f) for national supervisory authorities."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/workplace-emotion-detection/"
+    },
+    {
+      "slug": "ecommerce-recommender-systems",
+      "name": "E-Commerce Product Recommendation Feeds",
+      "category": "RetailTech",
+      "tier": "Minimal Risk",
+      "articleRef": "Digital Services Act & Recital 68",
+      "deadline": "Ongoing under DSA",
+      "maxFine": "DSA Fines (up to 6% global revenue)",
+      "riskVector": "Algorithmic dark patterns and behavioral exploitation",
+      "officialSource": "Regulation (EU) 2022/2065 Article 27",
+      "summary": "AI systems deployed in E-Commerce Product Recommendation Feeds (RetailTech) are classified as Minimal Risk under Digital Services Act & Recital 68. Engineering and legal teams must mitigate algorithmic dark patterns and behavioral exploitation prior to the Ongoing under DSA statutory deadline, with non-compliance capped at DSA Fines (up to 6% global revenue).",
+      "keyRequirements": [
+        "Compliance with DSA Article 27 recommender system transparency obligations",
+        "Clear user option to modify recommendation parameters or view un-curated feed",
+        "Absence of subliminal behavioral manipulation designed to impair autonomy"
+      ],
+      "exemptions": "Standard collaborative filtering models on non-sensitive consumer products. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document RetailTech Scope Exclusion",
+          "desc": "Record architectural evidence showing E-Commerce Product Recommendation Feeds operates inside minimal-risk bounds (Standard collaborative filtering models on non-sensitive consumer products) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2022/2065 Article 27."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/ecommerce-recommender-systems/"
+    },
+    {
+      "slug": "marketing-copy-generators",
+      "name": "AI Marketing Copy & Ad Headline Generators",
+      "category": "MarTech",
+      "tier": "Minimal to Limited Risk",
+      "articleRef": "Article 50(2)",
+      "deadline": "August 2, 2026",
+      "maxFine": "Proportionate SME Caps",
+      "riskVector": "Deceptive un-labeled sponsored synthetic content",
+      "officialSource": "Regulation (EU) 2024/1689 Article 50(2)",
+      "summary": "AI systems deployed in AI Marketing Copy & Ad Headline Generators (MarTech) are classified as Minimal to Limited Risk under Article 50(2). Engineering and legal teams must mitigate deceptive un-labeled sponsored synthetic content prior to the August 2, 2026 statutory deadline, with non-compliance capped at Proportionate SME Caps.",
+      "keyRequirements": [
+        "Machine-readable watermarking when generating consumer-facing images or text",
+        "Enterprise customer disclosure that drafted copy utilizes AI synthesis",
+        "Verification that upstream LLM adheres to EU copyright opt-out standards"
+      ],
+      "exemptions": "Internal brainstorming tools where outputs are edited and published by humans. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy Article 50(2) User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on AI Marketing Copy & Ad Headline Generators interfaces prior to August 2, 2026."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating MarTech APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2024/1689 Article 50(2)."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Internal brainstorming tools where outputs are edited and published by humans so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/marketing-copy-generators/"
+    },
+    {
+      "slug": "algorithmic-high-frequency-trading",
+      "name": "High-Frequency Algorithmic Trading Bots",
+      "category": "FinTech",
+      "tier": "Limited to High Risk",
+      "articleRef": "MiFID II & AI Act",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or MiFID II Fines",
+      "riskVector": "Market liquidity shock and flash-crash destabilization",
+      "officialSource": "Directive 2014/65/EU (MiFID II)",
+      "summary": "AI systems deployed in High-Frequency Algorithmic Trading Bots (FinTech) are classified as Limited to High Risk under MiFID II & AI Act. Engineering and legal teams must mitigate market liquidity shock and flash-crash destabilization prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or MiFID II Fines.",
+      "keyRequirements": [
+        "Automated circuit breakers and order rate limiters halting rogue algorithms",
+        "Historical back-testing against simulated high-volatility liquidity crises",
+        "Timestamped microsecond audit logs of all generated and canceled market orders"
+      ],
+      "exemptions": "Passive long-term index rebalancing algorithms operating on fixed schedules. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate FinTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting market liquidity shock and flash-crash destabilization across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated High-Frequency Algorithmic Trading Bots outputs."
+        },
+        {
+          "title": "Complete Conformity & EU Registration",
+          "desc": "Compile Annex IV technical documentation, sign the EU Declaration of Conformity under Annex VI, and register High-Frequency Algorithmic Trading Bots in the EU database before August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/algorithmic-high-frequency-trading/"
+    },
+    {
+      "slug": "fraud-detection-banking",
+      "name": "Banking Fraud & Anti-Money Laundering (AML)",
+      "category": "FinTech",
+      "tier": "Minimal Risk Boundary",
+      "articleRef": "Annex III(5)(b) Exemption",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Unjustified account freezing without human review",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 60",
+      "summary": "AI systems deployed in Banking Fraud & Anti-Money Laundering (AML) (FinTech) are classified as Minimal Risk Boundary under Annex III(5)(b) Exemption. Engineering and legal teams must mitigate unjustified account freezing without human review prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Human compliance officer review before permanent account suspension or closure",
+        "Clear SAR audit trail complying with EU Anti-Money Laundering Directives",
+        "Security shielding against adversarial transaction obfuscation techniques"
+      ],
+      "exemptions": "Transaction anomaly detection systems that do not evaluate consumer credit. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document FinTech Scope Exclusion",
+          "desc": "Record architectural evidence showing Banking Fraud & Anti-Money Laundering (AML) operates inside minimal-risk bounds (Transaction anomaly detection systems that do not evaluate consumer credit) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2024/1689 Recital 60."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk Boundary."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/fraud-detection-banking/"
+    },
+    {
+      "slug": "autonomous-delivery-drones",
+      "name": "Autonomous Delivery Drones & Mobile Robots",
+      "category": "Robotics",
+      "tier": "High Risk",
+      "articleRef": "Annex I (Machinery Reg 2023/1230)",
+      "deadline": "August 2, 2027",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Physical collision and pedestrian safety hazards",
+      "officialSource": "Regulation (EU) 2023/1230",
+      "summary": "AI systems deployed in Autonomous Delivery Drones & Mobile Robots (Robotics) are classified as High Risk under Annex I (Machinery Reg 2023/1230). Engineering and legal teams must mitigate physical collision and pedestrian safety hazards prior to the August 2, 2027 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Third-party Notified Body safety conformity assessment per Machinery Regulation",
+        "Failsafe geofencing and mechanical emergency motor cut-off systems",
+        "Robust sensor fusion validation under adverse weather and lighting conditions"
+      ],
+      "exemptions": "Warehouse automated guided vehicles in segregated areas with zero human access. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate Robotics Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting physical collision and pedestrian safety hazards across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Autonomous Delivery Drones & Mobile Robots outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex I (Machinery Reg 2023/1230)) prior to August 2, 2027."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/autonomous-delivery-drones/"
+    },
+    {
+      "slug": "clinical-triage-chatbots",
+      "name": "Symptom Checkers & Clinical Patient Triage",
+      "category": "HealthTech",
+      "tier": "High Risk",
+      "articleRef": "Annex I (MDR 2017/745)",
+      "deadline": "August 2, 2027",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Delayed emergency medical treatment from erroneous triage",
+      "officialSource": "Regulation (EU) 2017/745 (MDR)",
+      "summary": "AI systems deployed in Symptom Checkers & Clinical Patient Triage (HealthTech) are classified as High Risk under Annex I (MDR 2017/745). Engineering and legal teams must mitigate delayed emergency medical treatment from erroneous triage prior to the August 2, 2027 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Medical Device Class IIa/IIb certification via European Notified Body",
+        "Prominent emergency banner directing acute patients to 112/911 emergency care",
+        "Empirical clinical accuracy trials across pediatric and geriatric cohorts"
+      ],
+      "exemptions": "Administrative clinic appointment booking tools with zero symptom evaluation. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate HealthTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting delayed emergency medical treatment from erroneous triage across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Symptom Checkers & Clinical Patient Triage outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex I (MDR 2017/745)) prior to August 2, 2027."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/clinical-triage-chatbots/"
+    },
+    {
+      "slug": "automated-content-moderation",
+      "name": "Social Media Automated Content Moderation",
+      "category": "Trust & Safety",
+      "tier": "Minimal to Limited Risk",
+      "articleRef": "DSA & Recital 68",
+      "deadline": "Ongoing under DSA",
+      "maxFine": "DSA Fines (up to 6% global revenue)",
+      "riskVector": "Disproportionate censorship and suppression of lawful speech",
+      "officialSource": "Regulation (EU) 2022/2065 (DSA)",
+      "summary": "AI systems deployed in Social Media Automated Content Moderation (Trust & Safety) are classified as Minimal to Limited Risk under DSA & Recital 68. Engineering and legal teams must mitigate disproportionate censorship and suppression of lawful speech prior to the Ongoing under DSA statutory deadline, with non-compliance capped at DSA Fines (up to 6% global revenue).",
+      "keyRequirements": [
+        "Human appeal escalation workflow for users whose content has been removed",
+        "Transparency reports disclosing automated takedown precision and error rates",
+        "Regular adversarial testing against coordinated extremist evasion tactics"
+      ],
+      "exemptions": "Simple spam URL blacklists and deduplication hash matching (PhotoDNA). Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy DSA & Recital 68 User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on Social Media Automated Content Moderation interfaces prior to Ongoing under DSA."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating Trust & Safety APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2022/2065 (DSA)."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Simple spam URL blacklists and deduplication hash matching (PhotoDNA) so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/automated-content-moderation/"
+    },
+    {
+      "slug": "facial-recognition-retail",
+      "name": "Retail Store Shopper Analytics & Demographics",
+      "category": "RetailTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(1)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Unlawful biometric categorization and tracking in public retail",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(1)(a)",
+      "summary": "AI systems deployed in Retail Store Shopper Analytics & Demographics (RetailTech) are classified as High Risk under Annex III(1)(a). Engineering and legal teams must mitigate unlawful biometric categorization and tracking in public retail prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Complete prohibition against tracking individual shopper IDs across visits",
+        "Immediate anonymization of optical video frames into aggregate demographic tallies",
+        "Prominent door signage notifying store visitors of optical sensor presence"
+      ],
+      "exemptions": "Simple overhead laser break-beam foot-traffic counters with zero optical imaging. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate RetailTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting unlawful biometric categorization and tracking in public retail across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Retail Store Shopper Analytics & Demographics outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(1)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/facial-recognition-retail/"
+    },
+    {
+      "slug": "school-admissions-ranking",
+      "name": "University & School Admissions Ranking AI",
+      "category": "EdTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(3)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Socio-economic and racial discrimination in educational access",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(3)(a)",
+      "summary": "AI systems deployed in University & School Admissions Ranking AI (EdTech) are classified as High Risk under Annex III(3)(a). Engineering and legal teams must mitigate socio-economic and racial discrimination in educational access prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Historical training data audit to eliminate institutional admissions bias",
+        "Human admissions committee override authority on all rejected applicants",
+        "Detailed explanation reports provided to rejected applicants upon request"
+      ],
+      "exemptions": "Scheduling software for campus tours and admissions interview dates. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate EdTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting socio-economic and racial discrimination in educational access across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated University & School Admissions Ranking AI outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(3)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/school-admissions-ranking/"
+    },
+    {
+      "slug": "lead-scoring-crm",
+      "name": "B2B Sales Lead Scoring & CRM Enrichment",
+      "category": "SalesTech",
+      "tier": "Minimal Risk",
+      "articleRef": "Recital 68",
+      "deadline": "No specific deadline",
+      "maxFine": "General GDPR penalties",
+      "riskVector": "Inaccurate corporate firmographic attribute assignment",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 68",
+      "summary": "AI systems deployed in B2B Sales Lead Scoring & CRM Enrichment (SalesTech) are classified as Minimal Risk under Recital 68. Engineering and legal teams must mitigate inaccurate corporate firmographic attribute assignment prior to the No specific deadline statutory deadline, with non-compliance capped at General GDPR penalties.",
+      "keyRequirements": [
+        "Transparent explanation of predictive lead conversion score weights",
+        "Strict compliance with GDPR Article 6 legitimate interest for business contact data",
+        "Exclusion of consumer personal credit or health data from sales scoring"
+      ],
+      "exemptions": "Predictive lead ranking restricted to corporate enterprise accounts. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document SalesTech Scope Exclusion",
+          "desc": "Record architectural evidence showing B2B Sales Lead Scoring & CRM Enrichment operates inside minimal-risk bounds (Predictive lead ranking restricted to corporate enterprise accounts) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2024/1689 Recital 68."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/lead-scoring-crm/"
+    },
+    {
+      "slug": "automated-claims-adjusting",
+      "name": "Automated Property & Auto Claims Adjusting",
+      "category": "InsurTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(5)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Systemic undervaluation of damage claims",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(5)(a)",
+      "summary": "AI systems deployed in Automated Property & Auto Claims Adjusting (InsurTech) are classified as High Risk under Annex III(5)(a). Engineering and legal teams must mitigate systemic undervaluation of damage claims prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Damage assessment computer vision models calibrated against certified appraiser standards",
+        "Policyholder right to dispute automated damage estimates with human adjuster",
+        "Logging of all image inputs and estimated loss amounts for regulatory audit"
+      ],
+      "exemptions": "Preliminary claim intake and FNOL form-filling bots without settlement authority. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate InsurTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting systemic undervaluation of damage claims across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Automated Property & Auto Claims Adjusting outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(5)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/automated-claims-adjusting/"
+    },
+    {
+      "slug": "call-center-sentiment-analysis",
+      "name": "Call Center Customer Sentiment & Tone Tracking",
+      "category": "Support Tech",
+      "tier": "Limited Risk",
+      "articleRef": "Article 50(3)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€7,500,000 or 1.5% global turnover",
+      "riskVector": "Informing caller that emotional tone is being analyzed",
+      "officialSource": "Regulation (EU) 2024/1689 Article 50(3)",
+      "summary": "AI systems deployed in Call Center Customer Sentiment & Tone Tracking (Support Tech) are classified as Limited Risk under Article 50(3). Engineering and legal teams must mitigate informing caller that emotional tone is being analyzed prior to the August 2, 2026 statutory deadline, with non-compliance capped at €7,500,000 or 1.5% global turnover.",
+      "keyRequirements": [
+        "Audible automated notice informing callers of acoustic emotion analysis",
+        "Data minimization ensuring voice audio is discarded following post-call scoring",
+        "Supervisory controls prohibiting automated punitive agent scoring based solely on customer tone"
+      ],
+      "exemptions": "Basic call duration tracking and topic categorizing without vocal stress analysis. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy Article 50(3) User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on Call Center Customer Sentiment & Tone Tracking interfaces prior to August 2, 2026."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating Support Tech APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2024/1689 Article 50(3)."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Basic call duration tracking and topic categorizing without vocal stress analysis so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/call-center-sentiment-analysis/"
+    },
+    {
+      "slug": "supply-chain-forecasting",
+      "name": "Supply Chain Demand & Inventory Forecasting",
+      "category": "Logistics",
+      "tier": "Minimal Risk",
+      "articleRef": "Recital 68",
+      "deadline": "No specific deadline",
+      "maxFine": "None under AI Act",
+      "riskVector": "Stockouts and supply chain disruption from statistical forecast drift",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 68",
+      "summary": "AI systems deployed in Supply Chain Demand & Inventory Forecasting (Logistics) are classified as Minimal Risk under Recital 68. Engineering and legal teams must mitigate stockouts and supply chain disruption from statistical forecast drift prior to the No specific deadline statutory deadline, with non-compliance capped at None under AI Act.",
+      "keyRequirements": [
+        "Human inventory manager review of automated purchase order thresholds",
+        "Redundant supplier validation algorithms preventing single-point failure",
+        "Secure API pipelines protecting proprietary corporate warehouse data"
+      ],
+      "exemptions": "Internal demand forecasting models lacking automated factory control authority. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document Logistics Scope Exclusion",
+          "desc": "Record architectural evidence showing Supply Chain Demand & Inventory Forecasting operates inside minimal-risk bounds (Internal demand forecasting models lacking automated factory control authority) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2024/1689 Recital 68."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/supply-chain-forecasting/"
+    },
+    {
+      "slug": "generative-ai-game-assets",
+      "name": "Video Game AI NPC Dialogue & Asset Generation",
+      "category": "Gaming",
+      "tier": "Minimal Risk",
+      "articleRef": "Recital 68",
+      "deadline": "No specific deadline",
+      "maxFine": "None under AI Act",
+      "riskVector": "Offensive dynamic speech generation by autonomous NPCs",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 68",
+      "summary": "AI systems deployed in Video Game AI NPC Dialogue & Asset Generation (Gaming) are classified as Minimal Risk under Recital 68. Engineering and legal teams must mitigate offensive dynamic speech generation by autonomous npcs prior to the No specific deadline statutory deadline, with non-compliance capped at None under AI Act.",
+      "keyRequirements": [
+        "Content guardrails filtering hate speech and inappropriate NPC dialogue",
+        "Clear in-game menu notification informing players of AI-generated content",
+        "Terms of service prohibiting extraction of copyrighted proprietary character voices"
+      ],
+      "exemptions": "Pre-baked procedural generation algorithms with fixed scripted dialogue trees. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document Gaming Scope Exclusion",
+          "desc": "Record architectural evidence showing Video Game AI NPC Dialogue & Asset Generation operates inside minimal-risk bounds (Pre-baked procedural generation algorithms with fixed scripted dialogue trees) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2024/1689 Recital 68."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/generative-ai-game-assets/"
+    },
+    {
+      "slug": "predictive-maintenance-industrial",
+      "name": "Industrial Factory Predictive Maintenance AI",
+      "category": "Industry 4.0",
+      "tier": "Minimal to High Risk",
+      "articleRef": "Annex I / Recital 68",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "False negative bearing failure leading to industrial catastrophe",
+      "officialSource": "Regulation (EU) 2024/1689 Annex I",
+      "summary": "AI systems deployed in Industrial Factory Predictive Maintenance AI (Industry 4.0) are classified as Minimal to High Risk under Annex I / Recital 68. Engineering and legal teams must mitigate false negative bearing failure leading to industrial catastrophe prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Sensor anomaly detection models integrated with physical vibration safety sensors",
+        "Independent mechanical emergency machine shutdown valves",
+        "Daily cryptographic calibration logs of industrial sensor telemetry"
+      ],
+      "exemptions": "Standalone predictive maintenance tools on non-critical assembly equipment. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate Industry 4.0 Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting false negative bearing failure leading to industrial catastrophe across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Industrial Factory Predictive Maintenance AI outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex I / Recital 68) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/predictive-maintenance-industrial/"
+    },
+    {
+      "slug": "legal-document-discovery",
+      "name": "AI Contract Review & e-Discovery Litigation",
+      "category": "LegalTech",
+      "tier": "Minimal Risk",
+      "articleRef": "Recital 68",
+      "deadline": "No specific deadline",
+      "maxFine": "None under AI Act",
+      "riskVector": "Hallucinated legal citations and omitted trial evidence",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 68",
+      "summary": "AI systems deployed in AI Contract Review & e-Discovery Litigation (LegalTech) are classified as Minimal Risk under Recital 68. Engineering and legal teams must mitigate hallucinated legal citations and omitted trial evidence prior to the No specific deadline statutory deadline, with non-compliance capped at None under AI Act.",
+      "keyRequirements": [
+        "Supervising attorney sign-off on all privileged document productions",
+        "Zero-data retention agreements with model providers protecting attorney-client privilege",
+        "Regular validation of semantic search recall against manual sample reviews"
+      ],
+      "exemptions": "Document indexing tools operating under direct attorney supervision. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document LegalTech Scope Exclusion",
+          "desc": "Record architectural evidence showing AI Contract Review & e-Discovery Litigation operates inside minimal-risk bounds (Document indexing tools operating under direct attorney supervision) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2024/1689 Recital 68."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/legal-document-discovery/"
+    },
+    {
+      "slug": "ai-patent-drafting",
+      "name": "AI Patent Claim Drafting & Prior Art Search",
+      "category": "LegalTech",
+      "tier": "Minimal Risk",
+      "articleRef": "Recital 68",
+      "deadline": "No specific deadline",
+      "maxFine": "None under AI Act",
+      "riskVector": "Premature public disclosure of trade secrets to public model training sets",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 68",
+      "summary": "AI systems deployed in AI Patent Claim Drafting & Prior Art Search (LegalTech) are classified as Minimal Risk under Recital 68. Engineering and legal teams must mitigate premature public disclosure of trade secrets to public model training sets prior to the No specific deadline statutory deadline, with non-compliance capped at None under AI Act.",
+      "keyRequirements": [
+        "Strict air-gapped or zero-retention API deployment for novel invention claims",
+        "Licensed patent attorney verification of claim novelty and statutory formatting",
+        "Audit trail of prior art database queries for patent office filing disclosure"
+      ],
+      "exemptions": "Keyword-based patent gazette search bots without generative drafting capability. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document LegalTech Scope Exclusion",
+          "desc": "Record architectural evidence showing AI Patent Claim Drafting & Prior Art Search operates inside minimal-risk bounds (Keyword-based patent gazette search bots without generative drafting capability) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2024/1689 Recital 68."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/ai-patent-drafting/"
+    },
+    {
+      "slug": "autonomous-vehicle-perception",
+      "name": "Autonomous Vehicle Computer Vision & Perception",
+      "category": "AutoTech",
+      "tier": "High Risk",
+      "articleRef": "Annex I (Vehicle Safety Reg 2019/2144)",
+      "deadline": "August 2, 2027",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Fatal pedestrian misclassification in occluded visual environments",
+      "officialSource": "Regulation (EU) 2019/2144",
+      "summary": "AI systems deployed in Autonomous Vehicle Computer Vision & Perception (AutoTech) are classified as High Risk under Annex I (Vehicle Safety Reg 2019/2144). Engineering and legal teams must mitigate fatal pedestrian misclassification in occluded visual environments prior to the August 2, 2027 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Vehicle type-approval certification by European National Transport Authorities",
+        "Redundant multi-modal sensor fusion (LiDAR, Radar, HD Cameras)",
+        "Black-box Event Data Recorder (EDR) logging raw perception states during crash events"
+      ],
+      "exemptions": "Driver-assist comfort features (e.g. automatic wipers, auto-dimming headlights). Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate AutoTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting fatal pedestrian misclassification in occluded visual environments across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Autonomous Vehicle Computer Vision & Perception outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex I (Vehicle Safety Reg 2019/2144)) prior to August 2, 2027."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/autonomous-vehicle-perception/"
+    },
+    {
+      "slug": "spam-phishing-filtering",
+      "name": "Email Spam & Phishing Detection Cybersecurity",
+      "category": "Cybersecurity",
+      "tier": "Minimal Risk",
+      "articleRef": "Recital 68",
+      "deadline": "No specific deadline",
+      "maxFine": "None under AI Act",
+      "riskVector": "Erroneous quarantine of critical corporate communications",
+      "officialSource": "Regulation (EU) 2024/1689 Recital 68",
+      "summary": "AI systems deployed in Email Spam & Phishing Detection Cybersecurity (Cybersecurity) are classified as Minimal Risk under Recital 68. Engineering and legal teams must mitigate erroneous quarantine of critical corporate communications prior to the No specific deadline statutory deadline, with non-compliance capped at None under AI Act.",
+      "keyRequirements": [
+        "Admin override quarantine panel allowing users to release falsely flagged messages",
+        "Regular model updates protecting against novel adversarial phishing campaigns",
+        "Zero inspection of email body content beyond security telemetry extraction"
+      ],
+      "exemptions": "Basic SPF/DKIM/DMARC domain authentication filters without neural networks. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Document Cybersecurity Scope Exclusion",
+          "desc": "Record architectural evidence showing Email Spam & Phishing Detection Cybersecurity operates inside minimal-risk bounds (Basic SPF/DKIM/DMARC domain authentication filters without neural networks) rather than Annex III regulated domains."
+        },
+        {
+          "title": "Maintain GDPR & Platform Hygiene",
+          "desc": "Ensure data minimization, zero unconsented profiling, and clear user opt-outs aligned with Regulation (EU) 2024/1689 Recital 68."
+        },
+        {
+          "title": "Monitor Roadmap & Feature Creep",
+          "desc": "Re-classify outputs before shipping automated scoring or biometric features that could shift obligations beyond Minimal Risk."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/spam-phishing-filtering/"
+    },
+    {
+      "slug": "ai-meeting-summarizers",
+      "name": "AI Meeting Summarization & Note-Taking Bots",
+      "category": "Productivity",
+      "tier": "Minimal to Limited Risk",
+      "articleRef": "Article 50(1) & GDPR",
+      "deadline": "August 2, 2026",
+      "maxFine": "Proportionate SME Caps",
+      "riskVector": "Unconsented workplace recording and secret audio capture",
+      "officialSource": "Regulation (EU) 2024/1689 Article 50(1)",
+      "summary": "AI systems deployed in AI Meeting Summarization & Note-Taking Bots (Productivity) are classified as Minimal to Limited Risk under Article 50(1) & GDPR. Engineering and legal teams must mitigate unconsented workplace recording and secret audio capture prior to the August 2, 2026 statutory deadline, with non-compliance capped at Proportionate SME Caps.",
+      "keyRequirements": [
+        "Visual meeting avatar or audible prompt informing all attendees of AI recording",
+        "Explicit meeting host permission required before bot enters video call room",
+        "Enterprise GDPR data processing agreement and local EU audio data residency"
+      ],
+      "exemptions": "Manual voice memo dictation recorded by individual user for personal notes. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Deploy Article 50(1) & GDPR User Disclosures",
+          "desc": "Display unmistakable first-interaction AI notices or provenance labels on AI Meeting Summarization & Note-Taking Bots interfaces prior to August 2, 2026."
+        },
+        {
+          "title": "Maintain Downstream Transparency Files",
+          "desc": "Provide enterprise customers integrating Productivity APIs with clear disclosure guidelines and capability boundaries under Regulation (EU) 2024/1689 Article 50(1)."
+        },
+        {
+          "title": "Validate Safe-Harbor Exclusion Triggers",
+          "desc": "Review product roadmap changes against Manual voice memo dictation recorded by individual user for personal notes so feature updates do not cross into Annex III high-risk governance."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/ai-meeting-summarizers/"
+    },
+    {
+      "slug": "tenant-screening-algorithms",
+      "name": "Automated Tenant Screening & Rental Scoring",
+      "category": "PropTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(5)(b)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Systemic housing discrimination and eviction record bias",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(5)(b)",
+      "summary": "AI systems deployed in Automated Tenant Screening & Rental Scoring (PropTech) are classified as High Risk under Annex III(5)(b). Engineering and legal teams must mitigate systemic housing discrimination and eviction record bias prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Auditing of rental scoring models to prevent racial and source-of-income bias",
+        "Written adverse action notice detailing specific reasons for tenant rejection",
+        "Landlord human review required before denying applicant housing"
+      ],
+      "exemptions": "Direct credit bureau report fetching without proprietary algorithmic rental scoring. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate PropTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting systemic housing discrimination and eviction record bias across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Automated Tenant Screening & Rental Scoring outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(5)(b)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/tenant-screening-algorithms/"
+    },
+    {
+      "slug": "border-control-document-verification",
+      "name": "Automated Border e-Gates & Passport Readers",
+      "category": "GovTech",
+      "tier": "High Risk",
+      "articleRef": "Annex III(7)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "False document rejection and wrongful traveler detention",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(7)(a)",
+      "summary": "AI systems deployed in Automated Border e-Gates & Passport Readers (GovTech) are classified as High Risk under Annex III(7)(a). Engineering and legal teams must mitigate false document rejection and wrongful traveler detention prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Sub-second border guard human intervention stations adjacent to all e-gates",
+        "Third-party conformity assessment and rigorous biometric match benchmark testing",
+        "Encrypted audit logs of all border crossing decisions for Schengen oversight"
+      ],
+      "exemptions": "Domestic airport flight information display boards without traveler scanning. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate GovTech Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting false document rejection and wrongful traveler detention across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Automated Border e-Gates & Passport Readers outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(7)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/border-control-document-verification/"
+    },
+    {
+      "slug": "emergency-service-dispatch",
+      "name": "911/112 Emergency Call Dispatch Prioritization",
+      "category": "Public Safety",
+      "tier": "High Risk",
+      "articleRef": "Annex III(5)(c)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Delayed dispatch of emergency response vehicles to critical victims",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(5)(c)",
+      "summary": "AI systems deployed in 911/112 Emergency Call Dispatch Prioritization (Public Safety) are classified as High Risk under Annex III(5)(c). Engineering and legal teams must mitigate delayed dispatch of emergency response vehicles to critical victims prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Emergency dispatcher manual override over all automated call prioritization rankings",
+        "Failover architecture with zero single-point-of-failure and 99.999% uptime",
+        "Continuous acoustic training data validation across regional dialects and accents"
+      ],
+      "exemptions": "Non-emergency administrative municipal service request hotlines (311). Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate Public Safety Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting delayed dispatch of emergency response vehicles to critical victims across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated 911/112 Emergency Call Dispatch Prioritization outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(5)(c)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/emergency-service-dispatch/"
+    },
+    {
+      "slug": "water-treatment-automated-dosing",
+      "name": "Municipal Water Treatment Chemical Dosing AI",
+      "category": "Utilities",
+      "tier": "High Risk",
+      "articleRef": "Annex III(2)(a)",
+      "deadline": "August 2, 2026",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Chemical over-dosing resulting in toxic public drinking water contamination",
+      "officialSource": "Regulation (EU) 2024/1689 Annex III(2)(a)",
+      "summary": "AI systems deployed in Municipal Water Treatment Chemical Dosing AI (Utilities) are classified as High Risk under Annex III(2)(a). Engineering and legal teams must mitigate chemical over-dosing resulting in toxic public drinking water contamination prior to the August 2, 2026 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Physical pneumatic limiter valves capping maximum chemical injection rates",
+        "Real-time water quality sensor cross-checking by certified plant operators",
+        "Isolated industrial air-gapped SCADA network protecting dosing controllers"
+      ],
+      "exemptions": "Raw reservoir level telemetry monitoring without chemical pump control. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Mitigate Utilities Failure Modes",
+          "desc": "Design continuous post-market monitoring thresholds directly targeting chemical over-dosing resulting in toxic public drinking water contamination across production EU cohorts."
+        },
+        {
+          "title": "Configure Human Intervention & Override",
+          "desc": "Build explicit reviewer escalation paths and manual override logs per Article 14 so operators can reject automated Municipal Water Treatment Chemical Dosing AI outputs."
+        },
+        {
+          "title": "Notified Body Conformity Gate",
+          "desc": "Schedule joint Notified Body review under sectoral safety rules (Annex III(2)(a)) prior to August 2, 2026."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/water-treatment-automated-dosing/"
+    },
+    {
+      "slug": "subliminal-advertising-ai",
+      "name": "Subliminal Behavioral Advertising & Dark Nudges",
+      "category": "AdTech",
+      "tier": "Prohibited",
+      "articleRef": "Article 5(1)(a)",
+      "deadline": "February 2, 2025",
+      "maxFine": "€35,000,000 or 7% global turnover",
+      "riskVector": "Subconscious behavioral distortion impairing autonomous consumer choice",
+      "officialSource": "Regulation (EU) 2024/1689 Article 5(1)(a)",
+      "summary": "AI systems deployed in Subliminal Behavioral Advertising & Dark Nudges (AdTech) are classified as Prohibited under Article 5(1)(a). Engineering and legal teams must mitigate subconscious behavioral distortion impairing autonomous consumer choice prior to the February 2, 2025 statutory deadline, with non-compliance capped at €35,000,000 or 7% global turnover.",
+      "keyRequirements": [
+        "Immediate cessation of subliminal auditory or visual stimulus delivery algorithms",
+        "Removal of predictive nudging exploiting specific user neurodivergence or grief",
+        "Independent audit certifying ad delivery logic operates solely on conscious awareness"
+      ],
+      "exemptions": "Standard contextual banner ads and search keyword targeting. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Decommission Prohibited AdTech Workflows",
+          "desc": "Immediately block or remove algorithmic behaviors triggering Article 5(1)(a) bans against subconscious behavioral distortion impairing autonomous consumer choice across EU-facing deployments (in force since February 2, 2025)."
+        },
+        {
+          "title": "Re-Architect Toward Safe-Harbor Boundaries",
+          "desc": "Refactor product logic to operate strictly within non-prohibited boundaries such as: Standard contextual banner ads and search keyword targeting."
+        },
+        {
+          "title": "Preserve Legal Audit & Cessation Records",
+          "desc": "Document architectural removal and market withdrawal decisions referencing Regulation (EU) 2024/1689 Article 5(1)(a) for national supervisory authorities."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/subliminal-advertising-ai/"
+    },
+    {
+      "slug": "foundation-model-apis",
+      "name": "General-Purpose AI Foundation Model APIs",
+      "category": "AI Infrastructure",
+      "tier": "Chapter V Obligations",
+      "articleRef": "Articles 51-55",
+      "deadline": "August 2, 2025",
+      "maxFine": "€15,000,000 or 3% global turnover",
+      "riskVector": "Systemic risk and downstream transparency failure in customer apps",
+      "officialSource": "Regulation (EU) 2024/1689 Articles 51-55",
+      "summary": "AI systems deployed in General-Purpose AI Foundation Model APIs (AI Infrastructure) are classified as Chapter V Obligations under Articles 51-55. Engineering and legal teams must mitigate systemic risk and downstream transparency failure in customer apps prior to the August 2, 2025 statutory deadline, with non-compliance capped at €15,000,000 or 3% global turnover.",
+      "keyRequirements": [
+        "Publication of comprehensive training data summary per Article 53(1)(d)",
+        "Implementation of copyright compliance policy honoring EU text mining opt-outs",
+        "Adversarial red-teaming and European AI Office reporting for models >10^25 FLOPs"
+      ],
+      "exemptions": "Pure research prototypes not placed on commercial market or accessible via API. Systems operating strictly within this operational boundary remain outside elevated statutory requirements.",
+      "recommendedActionPlan": [
+        {
+          "title": "Assemble Upstream GPAI Documentation",
+          "desc": "Maintain evaluation benchmarks, acceptable use terms, and training corpus summaries aligned with Articles 51-55 before August 2, 2025."
+        },
+        {
+          "title": "Enforce Union Copyright & TDM Policies",
+          "desc": "Verify ingestion pipelines honor machine-readable opt-outs under Directive (EU) 2019/790 across commercial AI Infrastructure releases."
+        },
+        {
+          "title": "Assess Compute Thresholds (>10^25 FLOPs)",
+          "desc": "Evaluate whether training FLOPs trigger mandatory systemic-risk adversarial red-teaming and EU AI Office incident reporting."
+        }
+      ],
+      "url": "https://aiactcheck.site/check/foundation-model-apis/"
+    }
+  ]
+}
